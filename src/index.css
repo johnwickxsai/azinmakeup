@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FDFBF7;
+  --color-cream-soft: #F7F1E9;
+  --color-blush: #F8E8EC;
+  --color-blush-soft: #FBF2F4;
+  --color-blush-border: #EAD4DA;
+  --color-rose: #9E5263;
+  --color-rose-hover: #844050;
+  --color-gold: #B08843;
+  --color-gold-soft: #D9C39A;
+  --color-gold-line: #E8DCC8;
+  --color-ink: #2A1E21;
+  --color-ink-muted: #645357;
+
+  --font-display: "Cormorant Garamond", "Noto Sans Myanmar", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Myanmar", system-ui, -apple-system, sans-serif;
+  --font-myanmar: "Noto Sans Myanmar", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.lang-my {
+  font-family: var(--font-myanmar);
+  line-height: 1.85;
+}
+
+.lang-my h1,
+.lang-my h2,
+.lang-my h3 {
+  line-height: 1.45;
+}
+
+.font-display-brand {
+  font-family: var(--font-display);
+}
